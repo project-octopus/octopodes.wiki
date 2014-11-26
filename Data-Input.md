@@ -1,16 +1,24 @@
 Original Work
 ============
 
-* URL - `url` (required) 
-* Title - `name` (recommended) (could be derived from URL look-up)
-* Creator - `creator` (recommneded)
-* License - `license` (recommended)
+* URL - `url` (required) `URL`
+* Title - `name` (recommended) (could be derived from URL look-up) `TEXT`
+* Creator - `creator` (recommneded) `TEXT`
+* License - `license` (recommended) `TEXT`
 
 Re-used Work
 ============
-* Web Page URL - `url` (required)
+* Web Page URL - `url` (required) `URL`
 * URL of the original work - `isBasedOnUrl` (required)
-* Title of Web Page - `name` (could be derived from URL look-up)
+* Title of Web Page - `name` (could be derived from URL look-up) `TEXT`
+
+Review Information
+==================
+
+Each time a work or re-used is entered or reveiwed, we capture the following information from the submitter:
+
+* Reviewer - `reviewedBy` (required) `Person`
+* Review Date - `lastReviewed` (required) `Date`
 
 Other possible questions:
 

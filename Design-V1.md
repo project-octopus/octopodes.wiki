@@ -3,10 +3,12 @@ Simplified fixtures example:
     {                                                                           
       "docs": [
         {
+          "_id": "document_1",
           "@id": "works/1",
           "@type": "CreativeWork"
         },
         {
+          "_id": "document_2",
           "@id": "webpages/1",
           "@type": "WebPage",
           "hasPart": [

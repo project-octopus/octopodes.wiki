@@ -36,7 +36,7 @@ The current views are possible using this schema:
 * Count number of creative works
 * Count number of web pages
 * Count total number of edits
-* List all domains for works or web pages (currently ignoring media files)
+* List all domains for works or web pages (ignoring media files for the moment)
 * List all works or webpages on a particular domain
 * List everything on a particular web page
 * List all related webpages and media files for a particular work

@@ -14,7 +14,7 @@ Simplified fixtures example:
               "@id": "works/1/mediaobject/1",
               "@type": "MediaObject",
               "contentUrl" : "http://...",
-              "encodesCreativeWork: "works/1"
+              "encodesCreativeWork": "works/1"
             }
           ]
         }

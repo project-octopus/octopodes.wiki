@@ -26,3 +26,26 @@ Each document is equivalent to its Schema.org counterpart. For simplicity, relev
         }
       ]
     }
+
+### Versioning
+
+When a document is changed, we first save the current representation into a new document marked with a version number, and then save the new document. Most views will simply filter out any documents with the version marking, but history views can be keyed to these markings.
+
+    {                                                                           
+      "docs": [
+        {
+          "_id": "document_1",
+          "@id": "works/1",
+          "@type": "CreativeWork",
+          "name": "NEW TITLE",
+          "url": "http://..."
+        },
+        {
+          "_id": "document_1::v1",
+          "@id": "works/1",
+          "@type": "CreativeWork",
+          "name": "OLD TITLE",
+          "url": "http://..."
+        }
+      ]
+    }

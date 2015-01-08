@@ -5,7 +5,8 @@ Simplified fixtures example:
         {
           "_id": "document_1",
           "@id": "works/1",
-          "@type": "CreativeWork"
+          "@type": "CreativeWork",
+          "url": "http://..."
         },
         {
           "_id": "document_2",
@@ -18,7 +19,8 @@ Simplified fixtures example:
               "contentUrl" : "http://...",
               "encodesCreativeWork": "works/1"
             }
-          ]
+          ],
+          "url": "http://..."
         }
       ]
     }

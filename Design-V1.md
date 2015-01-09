@@ -29,6 +29,8 @@ Each document is equivalent to its Schema.org counterpart. For simplicity, relev
       ]
     }
 
+Each document will also carry a timestamp and the identity of the user who made the edit.
+
 ### Views
 
 The current views are possible using this schema:

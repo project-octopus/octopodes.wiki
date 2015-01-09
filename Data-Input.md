@@ -14,7 +14,7 @@ Web Page
 A Web Page may have one or more embedded `MediaObject` documents:
 
 * Media File - `contentUrl` (required) `URL`
-* Original Work - 'encodesCreativeWork` (required) `Foreign Key`
+* Original Work - `encodesCreativeWork` (required) `Foreign Key`
 * Title - `name` (should be the same as the original work) `TEXT`
 
 The media object could optionally record additional information:

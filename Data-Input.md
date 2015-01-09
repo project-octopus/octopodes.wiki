@@ -1,16 +1,27 @@
-Original Work
+Creative Work
 ============
-
 * URL - `url` (required) `URL`
 * Title - `name` (recommended) (could be derived from URL look-up) `TEXT`
 * Creator - `creator` (recommneded) `TEXT`
 * License - `license` (recommended) `TEXT`
+* Media File - `contentUrl` (recommended) `URL`
 
-Re-used Work
+Web Page
 ============
 * Web Page URL - `url` (required) `URL`
-* URL of the original work - `isBasedOnUrl` (required)
 * Title of Web Page - `name` (could be derived from URL look-up) `TEXT`
+
+A Web Page may have one or more embedded `MediaObject` documents:
+
+* Media File - `contentUrl` (required) `URL`
+* Original Work - 'encodesCreativeWork` (required) `Foreign Key`
+* Title - `name` (should be the same as the original work) `TEXT`
+
+The media object could optionally record additional information:
+* Link to original work - `isBasedOnUrl` (recommended) `URL`
+* Credit for the original work - `creator` (recommended) `URL`
+* License for the re-use - `license` (recommended) `TEXT`
+* Relationship to the original - `?` (e.g., "cropped") `TEXT`
 
 Review Information
 ==================

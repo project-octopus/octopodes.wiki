@@ -29,18 +29,22 @@ Each document is equivalent to its Schema.org counterpart. For simplicity, relev
       ]
     }
 
-Each document will also carry a timestamp and the identity of the user who made the edit.
+Each document will also carry a timestamp and the identity of the user who made the edit. There are two additional document types (not shown), `User` for a user's public profile, and `Identity` for a user's private info/password.
+
+#### Discussion
+
+It may be desirable to wrap each `MediaObject` in an additional `CreativeWork` so that another layer of information can be represented.
 
 ### Views
 
-The current views are possible using this schema:
+The current views are available using this schema:
 
 * Total number of creative works
 * Total number of web pages
 * Total number of edits
 * All domains for works or web pages (ignoring media files for the moment)
 * All works or webpages on a particular domain
-* Averything on a particular web page
+* Everything on a particular web page
 * All related webpages and media files for a particular work
 * All edits for a particular work or webpage
 * All edits by a particular user

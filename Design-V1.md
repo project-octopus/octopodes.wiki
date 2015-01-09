@@ -37,6 +37,8 @@ It may be desirable to wrap each `MediaObject` in an additional `CreativeWork` s
 
 #### Example
 
+The following example is presented in YAML for the sake of readability. It shows two works from the Rijksmuseum, and a single Wikipedia page containing two media objects which encode them.
+
 	---
 	  docs:
 	    -
@@ -60,13 +62,13 @@ It may be desirable to wrap each `MediaObject` in an additional `CreativeWork` s
 	          type: "MediaObject"
 	          encodesCreativeWork: "works/1",
 	          name: "The Threatened Swan, one of the top works in the Rijksmuseum"
-	          contentUrl: "http://upload.wikimedia.org/...The_Threatened_Swan.jpg",
+	          contentUrl: "http://upload.wiki...Swan.jpg",
 	        -
 	          id: "webpages/1/mediaobject/2"
 	          type: "MediaObject"
 	          encodesCreativeWork: "works/2",
-	          name: "Asselijn, Jan ~ Italian Landscape with the Ruins of a Roman Bridge and Aqueduct, undated, oil on canvas, Rijksmuseum, Amsterdam"
-	          contentUrl: "http://upload.wikimedia.org/...Roman_Bridge_and_Aqueduct.jpg"
+	          name: "Asselijn, Jan ~ Italian Landscape with the Ruins of a..."
+	          contentUrl: "http://upload.wiki...Aqueduct.jpg"
 
 ### Views
 

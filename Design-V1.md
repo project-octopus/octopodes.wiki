@@ -61,7 +61,7 @@ The following example is presented in YAML for the sake of readability. It shows
 	          id: "webpages/1/mediaobject/1"
 	          type: "MediaObject"
 	          encodesCreativeWork: "works/1",
-	          name: "The Threatened Swan, one of the top works in the Rijksmuseum"
+	          name: "The Threatened Swan, one of the top works in the Rijk..."
 	          contentUrl: "http://upload.wiki...Swan.jpg",
 	        -
 	          id: "webpages/1/mediaobject/2"

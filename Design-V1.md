@@ -1,8 +1,8 @@
 ### Documents
 
-Provenance information is stored in a single CouchDB database. There are two basic document types, `CreativeWork` and `WebPage`. Each webpage may encapsulate one or more `MediaObject` files that represent a work.
+Provenance information is stored in a single CouchDB database. There are two basic document types, `CreativeWork` and `WebPage`. Each webpage may encapsulate one or more `MediaObject` files that represent ("encode") a work.
 
-Each document is equivalent to its Schema.org counterpart. For simplicity, relevant properties such as `name`, `creator`, `license`, etc. are not included in the example:
+Each document is equivalent to its Schema.org counterpart. For the sake of brevity, important properties such as `name`, `creator`, `license`, etc. are omitted from the example:
 
     {                                                                           
       "docs": [
@@ -41,13 +41,20 @@ The current views are available using this schema:
 
 * Total number of creative works
 * Total number of web pages
-* Total number of edits
+* Total number of edits (See **Versioning** below)
 * All domains for works or web pages (ignoring media files for the moment)
 * All works or webpages on a particular domain
 * Everything on a particular web page
 * All related webpages and media files for a particular work
 * All edits for a particular work or webpage
 * All edits by a particular user
+
+#### Discussion
+
+Each "view" in CouchDB parlance is coded as a single mapreduce function pair, sacrificing ad-hoc queries in exchange for speed and scalability. We should design the schema and views with the following constraints as goals:
+
+* Most uses cases for data access should only require a single request to the database. Don't force the application to perform multiple requests to look up related information.
+* Make the keys for each view as informative as possible by using complex keys. For lists of results (like all matches for a particular domain), put all relevant information in the keys to avoid transferring entire documents over the wire.
 
 ### Versioning
 
@@ -71,3 +78,7 @@ When a document is changed, we first archive the current representation by makin
         }
       ]
     }
+
+### Migrations
+
+When migrating documents to a new schema, we should convert each document to the new format, and save the old format as an attachment.

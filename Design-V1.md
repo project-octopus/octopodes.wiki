@@ -31,10 +31,6 @@ Each document is equivalent to its Schema.org counterpart. For the sake of brevi
 
 Each document will also carry a timestamp and the identity of the user who made the edit. There are two additional document types (not shown), `User` for a user's public profile, and `Identity` for a user's private info/password.
 
-#### Discussion
-
-It may be desirable to wrap each `MediaObject` in an additional `CreativeWork` so that another layer of information can be represented.
-
 #### Example
 
 The following example is presented in YAML for the sake of readability. It shows two works from the Rijksmuseum, and a single Wikipedia page containing two media objects which encode them.
@@ -42,11 +38,13 @@ The following example is presented in YAML for the sake of readability. It shows
 	---
 	  docs:
 	    -
+	      doc_id: "document_1"
 	      id: "works/1"
 	      type: "CreativeWork"
 	      name: "The Threatened Swan, Jan Asselijn, c. 1650",
 	      url: "https://www.rijksmuseum.nl/en/collection/SK-A-4"
 	    -
+	      doc_id: "document_2"
 	      id: "works/2"
 	      type: "CreativeWork"
 	      name: "Muleteers beside an Italian Ruin, Jan Asselijn, c. 1650",
@@ -70,6 +68,10 @@ The following example is presented in YAML for the sake of readability. It shows
 	          name: "Asselijn, Jan ~ Italian Landscape with the Ruins of a..."
 	          contentUrl: "http://upload.wiki...Aqueduct.jpg"
 
+#### Discussion
+
+It may be desirable to wrap each `MediaObject` in an additional `CreativeWork` so that another layer of information can be represented.
+
 ### Views
 
 The current views are available using this schema:
@@ -83,6 +85,29 @@ The current views are available using this schema:
 * All related webpages and media files for a particular work
 * All edits for a particular work or webpage
 * All edits by a particular user
+
+#### Examples
+
+Output of views is based upon the above YAML document
+
+	Total works: 2
+	Total webpages: 1
+	Total edits: 3
+
+	All Domains:
+	* key: ["en.wikipedia.org"], value: 1
+	* key: ["rijksmuseum.nl"], value: 2
+	
+	Everything from en.wikipedia.org
+	* doc_id: "document_3", key: ["en.wikipedia.org","webpages/1","Jan Asselijn"] value: 1
+	
+	Everything from rijksmuseum.nl
+	* doc_id: "document_1", key: ["rijksmuseum.nl","works/1","The Threatened Swan, Jan Asselijn, c. 1650"], value :1
+	* doc_id: "document_2", key: ["rijksmuseum.nl","works/2","Muleteers beside an Italian Ruin, Jan Asselijn, c. 1650"], value: 1
+
+	Everything for The Threatened Swan
+	* doc_id: "document_1", key: ["works/1","works/1","The Threatened Swan, Jan Asselijn, c. 1650], value :1
+	* doc_id: "document_3", key: ["works/1","webpages/1/mediaobjects/1","The Threatened Swan, one of the topworks in the Rijksmuseum"], value :1
 
 #### Discussion
 

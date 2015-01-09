@@ -33,17 +33,19 @@ Each document is equivalent to its Schema.org counterpart. For simplicity, relev
 
 The current views are possible using this schema:
 
-* Count number of creative works
-* Count number of web pages
-* Count total number of edits
-* List all domains for works or web pages (ignoring media files for the moment)
-* List all works or webpages on a particular domain
-* List everything on a particular web page
-* List all related webpages and media files for a particular work
+* Total number of creative works
+* Total number of web pages
+* Total number of edits
+* All domains for works or web pages (ignoring media files for the moment)
+* All works or webpages on a particular domain
+* Averything on a particular web page
+* All related webpages and media files for a particular work
+* All edits for a particular work or webpage
+* All edits by a particular user
 
 ### Versioning
 
-When a document is changed, we first save the current representation into a new document marked with a version number, and then save the new document. Most views will simply filter out any documents with the version marking, but history views can be keyed to these markings.
+When a document is changed, we first archive the current representation by making a copy marked with a version number, and then inserting the new document. Most views will simply filter out any documents with the version marking, but history views can be keyed to these markings.
 
     {                                                                           
       "docs": [

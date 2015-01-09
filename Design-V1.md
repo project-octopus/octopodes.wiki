@@ -35,6 +35,39 @@ Each document will also carry a timestamp and the identity of the user who made 
 
 It may be desirable to wrap each `MediaObject` in an additional `CreativeWork` so that another layer of information can be represented.
 
+#### Example
+
+	---
+	  docs:
+	    -
+	      id: "works/1"
+	      type: "CreativeWork"
+	      name: "The Threatened Swan, Jan Asselijn, c. 1650",
+	      url: "https://www.rijksmuseum.nl/en/collection/SK-A-4"
+	    -
+	      id: "works/2"
+	      type: "CreativeWork"
+	      name: "Muleteers beside an Italian Ruin, Jan Asselijn, c. 1650",
+	      url: "https://www.rijksmuseum.nl/en/collection/SK-C-89"
+	    -
+	      id: "webpages/1"
+	      type: "WebPage"
+	      name: "Jan Asselijn",
+	      url: "http://en.wikipedia.org/wiki/Jan_Asselijn"
+	      hasPart:
+	        -
+	          id: "webpages/1/mediaobject/1"
+	          type: "MediaObject"
+	          encodesCreativeWork: "works/1",
+	          name: "The Threatened Swan, one of the top works in the Rijksmuseum"
+	          contentUrl: "http://upload.wikimedia.org/...The_Threatened_Swan.jpg",
+	        -
+	          id: "webpages/1/mediaobject/2"
+	          type: "MediaObject"
+	          encodesCreativeWork: "works/2",
+	          name: "Asselijn, Jan ~ Italian Landscape with the Ruins of a Roman Bridge and Aqueduct, undated, oil on canvas, Rijksmuseum, Amsterdam"
+	          contentUrl: "http://upload.wikimedia.org/...Roman_Bridge_and_Aqueduct.jpg"
+
 ### Views
 
 The current views are available using this schema:

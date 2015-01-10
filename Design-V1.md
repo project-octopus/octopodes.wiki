@@ -2,6 +2,8 @@
 
 Provenance information is stored in a single CouchDB database. There are two basic document types, `CreativeWork` and `WebPage`. Each webpage may encapsulate one or more `MediaObject` files that represent ("encode") a work.
 
+> It feels backwards to group publications of a work on a web page, rather than having discrete publications, each of which might have a web page as a property, or some other locator/identifier. I'm also skeptical of relating each mediaobject to a work -- there can be many encodings of a single work on a page, and it can be hard to discover all or sometimes any of them. It should be possible to associate any number of media objects >= 0 with a publication. I guess >= 1 can be done in current schema by having lots of media objects, but the 0 case seems not possible.
+
 Each document is equivalent to its Schema.org counterpart. For the sake of brevity, important properties such as `name`, `creator`, `license`, etc. are omitted from the example:
 
     {                                                                           
@@ -34,6 +36,8 @@ Each document will also carry a timestamp and the identity of the user who made 
 #### Example
 
 The following example is presented in YAML for the sake of readability. It shows two works from the Rijksmuseum, and a single Wikipedia page containing two media objects which encode them.
+
+> I don't think CreativeWork should have a url. That is just another publication, or in this schema, a media object encoding the work in question would be under a web page document.
 
 	---
 	  docs:
@@ -72,6 +76,8 @@ The following example is presented in YAML for the sake of readability. It shows
 
 It may be desirable to wrap each `MediaObject` in an additional `CreativeWork` so that another layer of information can be represented.
 
+> Shouldn't be done unless in fact there's another CreativeWork (eg adaptation of first one), in which cease there should be another CreativeWork document, and the mediaobject should refer to the second one.
+
 ### Views
 
 The current views are available using this schema:
@@ -80,6 +86,9 @@ The current views are available using this schema:
 * Total number of web pages
 * Total number of edits (See **Versioning** below)
 * All domains for works or web pages (ignoring media files for the moment)
+
+> what is the domains for works query? hopefully not the url field of CreativeWork, which ought go.
+
 * All works or webpages on a particular domain
 * Everything on a particular web page
 * All related webpages and media files for a particular work

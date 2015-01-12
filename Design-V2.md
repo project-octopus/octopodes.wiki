@@ -52,15 +52,15 @@ Not yet specified: "use" information such as views and favorites would typically
 	    -
 	      id: "publication/3"
 	      type: "WebPage/Publication"
-              about: "work/1"
-              hasPart: "object/1"
+	      about: "work/1"
+	      hasPart: "object/1"
 	      publisher: "Wikipedia"
 	      url: "http://en.wikipedia.org/wiki/Jan_Asselijn"
            -
 	      id: "publication/4"
 	      type: "WebPage/Publication"
-              about: "work/2"
-              hasPart: "object/2"
+	      about: "work/2"
+	      hasPart: "object/2"
 	      publisher: "Wikipedia"
 	      url: "http://en.wikipedia.org/wiki/Jan_Asselijn"
 	    -
@@ -81,7 +81,7 @@ Not yet specified: "use" information such as views and favorites would typically
 	      about: "work/1"
 	      name/stated: "File:Jan Asselijn - The Threatened Swan.jpg"
 	      publisher: "Wikipedia"
-              isBasedOnUrl: "publication/1"
+	      isBasedOnUrl: "publication/1"
 	      url: "http://en.wikipedia.org/wiki/File:Jan_Asselijn...Swan.jpg"
 
 In summary, top-level works can be stored as a Painting, Photograph, or a generic CreativeWork. Publications of these works will be stored as a WebPage/Publication, referencing multiple (if any) known objects manifesting the work in that publication.

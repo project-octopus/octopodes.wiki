@@ -1,3 +1,20 @@
+### Documents
+
+#### Example
+
+The following example is presented in YAML for the sake of readability. The example begins with two works that are both a `Painting`:
+
+* The Threatened Swan by Jan Asselijn
+* Muleteers beside an Italian Ruin by Jan Asselijn
+
+The information in each record is to be gathered and edited by the users of Project Octopus to reflect our best understanding of the rights of this work. The record does not need a URL as it describes a Creative Work and not a particular realization of it.
+
+Each painting has a few different "publications" or direct realizations/expressions of the work. The first is an `ItemPage` published by the Rijksmuseum. This is a web page that is specifically devoted to this work. One of the paintings also has an `ItemPage` on Wikimedia Commons. The data for each publication record should be an accurate recording of the information about the work found on that web page, including rights information and any links to source material.
+
+Each painting also has an additional publication which is an `ImageObject` that is "part of" the Wikipedia page for the artist.
+
+The artist's Wikipedia page is given its own separate `Webpage` document, which simply records the title of the page.
+
 	---
 	  docs:
 	    -
@@ -31,7 +48,7 @@
 	      url: "https://www.rijksmuseum.nl/en/collection/SK-C-89"
 	      publisher: "Rijksmuseum"
 	    -
-	      id: "webpages/2"
+	      id: "webpages/3"
 	      type: "WebPage"
 	      name: "Jan Asselijn"
 	      publisher: "Wikipedia"
@@ -53,10 +70,12 @@
 	      name: "Asselijn, Jan ~ Italian Landscape with the Ruins of a..."
 	      partOf: "http://en.wikipedia.org/wiki/Jan_Asselijn"
 	    -
-	      id: "webpages/3"
+	      id: "webpages/4"
 	      type: "ItemPage"
 	      encodesCreativeWork: "works/1"
 	      isBasedOnUrl: "http://hdl.handle.net/10934/RM0001.COLLECT.5829"
 	      name: "File:Jan Asselijn - The Threatened Swan.jpg"
 	      publisher: "Wikipedia"
 	      url: "http://en.wikipedia.org/wiki/File:Jan_Asselijn...Swan.jpg"
+
+In summary, top-level works can be stored as a Painting, Photograph, or a generic CreativeWork. Publications of these works will be stored as an ItemPage or some kind of MediaObject that is part of another web page or publication.

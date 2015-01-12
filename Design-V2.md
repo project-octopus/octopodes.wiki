@@ -15,7 +15,7 @@ Each painting also an `ImageObject` record that is "part of" potentially multipl
 
 The artist's Wikipedia page is recorded as two separate publications, one for each painting appearing on the page.
 
-Not yet specified: "use" information such as views and favorites would typically be associated with a publication record.
+Not yet specified: "use" information such as views and favorites would typically be associated with a publication record; adaptation/inclusion relationships between works. isBasedOnUrl specializations might be one way to handle noting type of adaptation, eg isBasedOnUrl/Crop, where the value is URL for another work.
 
 	---
 	  docs:

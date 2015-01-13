@@ -10,7 +10,7 @@ The next two are `WebPage` objects: a Rijksmuseum page "about" the painting, and
 
 There is one junction table `creative_work_has_part` with two rows to join the three records for the Wikipedia article.
 
-The schema should be developed further to capture the "based on" relationships between works.
+The schema should be developed further to capture the "based on" relationships between works. Keep in mind that the Schema.org context says that a work can have "multiple sources".
 
 	---
 	thing:

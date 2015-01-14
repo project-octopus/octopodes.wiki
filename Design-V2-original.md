@@ -34,7 +34,7 @@ The artist's Wikipedia page is given its own separate `Webpage` document, which 
 	    -
 	      id: "webpages/1"
 	      type: "ItemPage"
-	      encodesCreativeWork: "works/1"
+	      about: "works/1"
 	      license: "Public Domain"
 	      name: "The Threatened Swan, Jan Asselijn, c. 1650",
 	      url: "https://www.rijksmuseum.nl/en/collection/SK-A-4"
@@ -42,7 +42,7 @@ The artist's Wikipedia page is given its own separate `Webpage` document, which 
 	    -
 	      id: "webpages/2"
 	      type: "ItemPage"
-	      encodesCreativeWork: "works/2"
+	      about: "works/2"
 	      license: "Public Domain"
 	      name: "Muleteers beside an Italian Ruin, Jan Asselijn, c. 1650"
 	      url: "https://www.rijksmuseum.nl/en/collection/SK-C-89"
@@ -72,7 +72,7 @@ The artist's Wikipedia page is given its own separate `Webpage` document, which 
 	    -
 	      id: "webpages/4"
 	      type: "ItemPage"
-	      encodesCreativeWork: "works/1"
+	      about: "works/1"
 	      isBasedOnUrl: "http://hdl.handle.net/10934/RM0001.COLLECT.5829"
 	      name: "File:Jan Asselijn - The Threatened Swan.jpg"
 	      publisher: "Wikipedia"
